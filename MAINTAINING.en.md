@@ -342,8 +342,8 @@ blocked) · ALLOWED (a known upstream-inherited dead link we cannot fix, listed 
 - Release/periodic check (exits non-zero on a newly broken link): `python3 -I scripts/check-external-links.py --strict`
 
 External-link liveness is flaky, so it is **not a merge gate**. Instead the non-blocking
-[`external-links`](.github/workflows/external-links.yml) workflow runs `--strict` every Monday and on
-manual dispatch, turning red when a DOWN not on the allowlist newly appears. Dead links inherited by
+[`external-links`](.github/workflows/external-links.yml) workflow runs `--strict` on manual
+dispatch, turning red when a DOWN not on the allowlist newly appears. Dead links inherited by
 upstream-preserved files (for example a vanished contributor account credited in `CHANGELOG.zh.md`) are
 ones we cannot fix, so they go on the allowlist with a reason and are excluded from the strict check.
 
