@@ -17,6 +17,7 @@
 
 ### 제거
 
+- **외부 링크 점검의 주간 스케줄을 없앴습니다.** 해외 러너에서 국내 기관 사이트(`pipc.go.kr`·`privacy.go.kr`)가 시간 초과로 거짓 실패를 냈습니다. [`external-links`](.github/workflows/external-links.yml) 는 이제 수동 실행으로만 돕니다.
 - **자체 업데이트와 미리 빌드한 배포물을 없앴습니다.** 화면의 원클릭 업데이트(헤더 배지·설정 카드)와 `/api/update/*` API, 기동 시 바이너리 교체·롤백, `start.sh`/`start.bat` 의 종료 코드 75 재시작을 제거했습니다. Releases zip 과 ghcr 이미지도 더 이상 발행하지 않습니다. 모든 설치는 소스에서 빌드합니다: Docker 는 `docker compose up -d --build`, 업데이트는 `./update.sh` 입니다. `.env` 의 `ARTEX_TAG` 는 더 이상 쓰지 않습니다.
 
 ### 수정

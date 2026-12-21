@@ -17,6 +17,7 @@ The upstream ARTEX project's per-version release history (0.3.x and earlier) and
 
 ### Removed
 
+- **The weekly schedule for the external-link check is removed.** Korean government sites (`pipc.go.kr`, `privacy.go.kr`) timed out from overseas runners and caused false failures. [`external-links`](.github/workflows/external-links.yml) now runs only on manual dispatch.
 - **Self-update and prebuilt distributions are gone.** The in-app one-click update (header badge and Settings card), the `/api/update/*` API, the startup binary swap and rollback, and the exit-code-75 restart in `start.sh`/`start.bat` are removed. Releases zips and the ghcr image are no longer published. Every install builds from source: `docker compose up -d --build` for Docker, `./update.sh` to update. `ARTEX_TAG` in `.env` is no longer used.
 
 ### Fixed

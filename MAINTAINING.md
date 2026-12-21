@@ -317,7 +317,7 @@ DOWN(404·410·5xx·연결 오류, 깨졌을 가능성 높음).
 - 릴리스·주기 점검(새로 깨진 링크가 있으면 비정상 종료): `python3 -I scripts/check-external-links.py --strict`
 
 외부 링크 생존은 flaky 하므로 **머지 게이트에 넣지 않습니다**. 대신 비차단 워크플로
-[`external-links`](.github/workflows/external-links.yml) 가 매주 월요일과 수동 실행으로
+[`external-links`](.github/workflows/external-links.yml) 가 수동 실행으로
 `--strict` 를 돌려, allowlist 에 없는 DOWN 이 새로 생기면 빨갛게 드러냅니다. 상류 원문 보존
 파일이 물려받은 죽은 링크(예: `CHANGELOG.zh.md` 가 크레딧한, 사라진 기여자 계정)는 우리가
 고칠 수 없으므로 allowlist 에 사유와 함께 적어 strict 점검에서 뺍니다.
